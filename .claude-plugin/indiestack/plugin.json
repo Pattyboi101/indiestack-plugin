@@ -1,0 +1,9 @@
+{
+  "name": "indiestack",
+  "version": "1.0.0",
+  "description": "Stack health scoring and developer tool discovery for AI coding agents",
+  "mcp": {
+    "command": "uvx",
+    "args": ["--from", "indiestack", "indiestack-mcp"]
+  }
+}

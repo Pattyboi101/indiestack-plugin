@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "plugins": [
+    {
+      "name": "indiestack",
+      "version": "1.0.0",
+      "description": "Stack health scoring and developer tool discovery. Analyze dependencies, find tools, check compatibility — powered by 6,500+ tools.",
+      "readme": "README.md"
+    }
+  ]
+}
